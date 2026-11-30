@@ -398,3 +398,7 @@
 [submodule "plugins/decky-ssh"]
 	path = plugins/decky-ssh
 	url = https://github.com/nicholasyoannou/decky-ssh-switch.git
+[submodule "plugins/VisionDeck"]
+	path = plugins/VisionDeck
+	url = https://github.com/Muscian/VIPG.git
+	branch = decky-store
